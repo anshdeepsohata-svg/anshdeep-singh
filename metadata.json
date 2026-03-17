@@ -1,0 +1,5 @@
+{
+  "name": "ansh endless runner game",
+  "description": "A high-speed 3D endless runner game built with Three.js featuring procedural tracks, lane-based movement, and increasing difficulty.",
+  "requestFramePermissions": []
+}
